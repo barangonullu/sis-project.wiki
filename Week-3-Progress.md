@@ -11,6 +11,12 @@
 - GitHub Actions CI: ShellCheck, build, all tests against PostgreSQL, Docker build
 - reset.sh and push.sh
 - Final README.md, INSTALL.md and MANUAL.md
+- Version set to 1.0, develop merged into main
+- Release tag v1.0 and GitHub release created
+- Final image pushed to Docker Hub: barangonullu/sis-project-app:v1.0 and latest
+- Final check from a clean clone of main: start.sh twice without errors, add/list/update/delete
+  with the examples from the project description, stop.sh, reset.sh, shellcheck clean,
+  no docker-compose.yml, 24/24 tests passed
 
 ## Problems and Solutions
 - The database port is not published, so integration tests connect to the
@@ -23,6 +29,5 @@
   mounted logs/ folder on the host.
 
 ## Remaining
-- v1.0 release tag and final Docker Hub image
 - Presentation slides and demo script
 - Blackboard submission
